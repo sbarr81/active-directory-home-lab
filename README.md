@@ -2,14 +2,31 @@
 
 ## Overview
 
-This project demonstrates the deployment of a Windows Server 2022 Active Directory environment using Oracle VirtualBox. The lab simulates a small enterprise network by configuring:
+This project demonstrates the deployment and administration of a Windows Server 2022 Active Directory environment using Oracle VirtualBox. The lab includes a Windows Server Domain Controller and a Windows 11 Enterprise client configured on an isolated virtual network to simulate a small enterprise environment.
 
-- Active Directory Domain Services (AD DS)
+The project covers:
+
+- Active Directory Domain Services
 - DNS
-- Organizational Units (OUs)
+- Organizational Units
 - Users and Security Groups
-- Windows 11 Domain-Joined Client
+- Windows 11 Domain Join
 - Group Policy
+
+## Objectives
+
+This project was built to gain hands-on experience deploying and managing a Windows Active Directory environment in a virtual lab.
+
+Key objectives included:
+
+- Install and configure Windows Server 2022
+- Deploy Active Directory Domain Services (AD DS)
+- Configure a Windows DNS server
+- Create Organizational Units (OUs)
+- Create and manage users and security groups
+- Join a Windows 11 client to the domain
+- Validate DNS resolution and domain authentication
+- Configure and test Group Policy Objects (GPOs)
 
 ## Lab Environment
 
@@ -24,6 +41,21 @@ This project demonstrates the deployment of a Windows Server 2022 Active Directo
 
 ---
 ## Network Diagram
+
+The lab consists of one Windows Server 2022 Domain Controller (DC01) and one Windows 11 Enterprise client (CLIENT01) running inside Oracle VirtualBox on an isolated internal network.
+
+The Domain Controller hosts:
+
+- Active Directory Domain Services
+- DNS
+- Organizational Units
+- User Accounts
+- Security Groups
+- Group Policy
+
+The Windows 11 client was successfully joined to the hoodie.local domain and authenticated using Active Directory credentials.
+
+The following diagram illustrates the virtual lab topology, including the Ubuntu host, Oracle VirtualBox, Windows Server 2022 Domain Controller, Windows 11 client, and the Active Directory/DNS services used for authentication and name resolution.
 
 ```mermaid
 graph LR
@@ -44,6 +76,9 @@ D <-->|Authentication| E
 
 D <-->|DNS Queries| F
 ```
+---
+
+## Implementation Summary
 
 ---
 # Project Screenshots
