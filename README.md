@@ -12,6 +12,18 @@ The project covers:
 - Users and Security Groups
 - Windows 11 Domain Join
 - Group Policy
+  
+## Technologies Used
+
+- Windows Server 2022
+- Windows 11 Enterprise
+- Active Directory Domain Services
+- DNS
+- Group Policy
+- Oracle VirtualBox
+- Ubuntu Linux
+- Git
+- GitHub
 
 ## Objectives
 
@@ -79,6 +91,18 @@ D <-->|DNS Queries| F
 ---
 
 ## Implementation Summary
+
+## Key Takeaways
+
+During this project I learned how to:
+
+- Deploy a Windows Server Domain Controller
+- Configure Active Directory Domain Services
+- Configure DNS for domain authentication
+- Create Organizational Units and Security Groups
+- Join Windows clients to an Active Directory domain
+- Validate authentication and name resolution
+- Document technical projects using GitHub
 
 ---
 # Project Screenshots
