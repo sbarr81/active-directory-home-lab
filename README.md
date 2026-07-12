@@ -23,7 +23,29 @@ This project demonstrates the deployment of a Windows Server 2022 Active Directo
 | Networking | Internal Virtual Network |
 
 ---
+## Network Diagram
 
+```mermaid
+graph LR
+
+A[Ubuntu Linux Host]
+
+A --> B[Oracle VirtualBox]
+
+B --> C[DC01<br/>Windows Server 2022<br/>192.168.10.10]
+
+B --> D[CLIENT01<br/>Windows 11 Enterprise<br/>192.168.10.20]
+
+C --> E[Active Directory Domain Services]
+
+C --> F[DNS Server]
+
+D <-->|Authentication| E
+
+D <-->|DNS Queries| F
+```
+
+---
 # Project Screenshots
 
 ## 1. Virtual Lab Environment
